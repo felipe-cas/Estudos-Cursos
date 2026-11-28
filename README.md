@@ -18,8 +18,10 @@
 		<img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="70" height="70"></a>
 	<a href="https://github.com/felipe-cas/Estudos-Cursos/tree/main/html_css">
 		<img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg" title="CSS3" alt="CSS3" width="70" height="70"></a>
-		<a href="https://github.com/felipe-cas/Estudos-Cursos/tree/main/curso_js">
-		<img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JAVASCRIPT" alt="JAVASCRIPT" width="70" height="70"></a>
+	<a href="https://github.com/felipe-cas/Estudos-Cursos/tree/main/curso_js">
+	<img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JAVASCRIPT" alt="JAVASCRIPT" width="70" height="70"></a>
+	<a href="https://github.com/felipe-cas/Estudos-Cursos/tree/main/curso_php">
+	<img src="https://github.com/devicons/devicon/blob/master/icons/php/php-original.svg" title="PHP" alt="PHP" width="70" height="70"></a>
 	<a href="https://github.com/felipe-cas/Estudos-Cursos/tree/main/curso_c">
 		<img src="https://github.com/devicons/devicon/blob/master/icons/c/c-original.svg" title="C" alt="C" width="70" height="70"></a>
 	<a href="https://github.com/felipe-cas/Estudos-Cursos/tree/main/curso_java">
