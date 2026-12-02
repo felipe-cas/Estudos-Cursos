@@ -5,8 +5,14 @@
 	--ghostWhite: 	#FAFAFF;
 	--lavender:		#EFEAFF;
 	--winkle: 		#E4D9FF;
+	--wingray:		#8687B4;
 	--indigo: 		#273469;
 	--space: 		#1E2749;
+
+	--aprovado: 	#40F740;
+	--reprovado:	#F74040;
+
+	--shadow:		#1E27491D;
 }
 
 *{
@@ -15,6 +21,7 @@
 
 	font-family: Geneva, Verdana, sans-serif;
 	box-sizing: border-box;
+	color: var(--jetBlack);
 }
 
 html, body{
@@ -56,14 +63,16 @@ main{
 	height: 100%;
 	width:  100%;
 
+	border: 2px solid var(--winkle);
 	border-radius: 20px;
 
 	background-color: var(--lavender);
+	box-shadow: 0px 0px 5px 1px var(--shadow);
 }
 
 .classForm{
 	display: grid;
-	grid-template-rows: 1fr 1fr 5fr;
+	grid-template-rows: 2fr 2fr 6fr;
 	gap: 15px;
 
 	height: 80%;
@@ -72,9 +81,18 @@ main{
 
 .classFieldset{
 	height: 40px;
-	border: 2px solid lightgray;
+	border: 2px solid var(--wingray);
 	border-radius: 10px;
 	overflow: hidden;
+	transition: 0.2s ease;
+}
+
+.classFieldset:hover{
+	border-color: var(--indigo);
+}
+
+.classFieldset:focus-within{
+	border-color: var(--space);
 }
 
 .classFieldset input{
@@ -84,6 +102,7 @@ main{
 	border: none;
 
 	text-align: center;
+	font-size: 1.2em;
 	appearance: textfield;
 }
 
@@ -93,6 +112,20 @@ main{
 
 	justify-self: center;
 	align-self: center;
+
+	font-size: 1.2em;
+	color: var(--jetBlack);
+
+	border: 2px solid var(--wingray);
+	border-radius: 10px;
+
+	background-color: white;
+	transition: 0.2s ease;
+}
+
+.classBtn:hover{
+	border-color: var(--indigo);
+	cursor: pointer;
 }
 
 .sectionInfos{
@@ -102,13 +135,16 @@ main{
 	width:  100%;
 	gap: 20px;
 
+	border: 2px solid var(--winkle);
 	border-radius: 20px;
 
 	background-color: var(--lavender);
+	box-shadow: 0px 0px 5px 1px var(--shadow);
 }
 
 .sectionInfos h2{
 	text-align: center;
+	padding: 10px;
 }
 
 .divNotaInfo{
@@ -126,14 +162,54 @@ main{
 	height: 20px;
 	width:  20px;
 	border-radius: 50%;
-	background-color: red;
 }
 
 .sectionSecundaria{
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+
 	height: 100%;
 	width:  100%;
 
+	border: 2px solid var(--winkle);
 	border-radius: 20px;
+	padding: 20px 10px;
 
 	background-color: var(--lavender);
+	box-shadow: 0px 0px 5px 1px var(--shadow);
+}
+
+.classTable{
+	width: 100%;
+	border-collapse: collapse;
+	background-color: var(--ghostWhite);
+	color: black;
+}
+
+.linhaAprovado{
+	background-color: var(--aprovado);
+}
+
+.linhaReprovado{
+	background-color: var(--reprovado);
+}
+
+.classTable td{
+	border: 1px solid var(--space);
+	padding: 5px;
+}
+
+.tabelaNome{
+	width: 90%;
+}
+
+footer{
+	background-color: var(--ghostWhite);
+	color: var(--winkle);
+
+	font-weight: bolder;
+	font-size: 1.2em;
+
+	text-align: center;
 }
