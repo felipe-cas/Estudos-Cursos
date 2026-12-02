@@ -5,17 +5,26 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>DESAFIO 001</title>
 	<link rel="stylesheet" type="text/css" href="style.css">
+	<?php
+		include './functions.php';
+
+		if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+			$nome = $_POST['nome'];
+			$nota = $_POST['nota'];
+			pushDados($nome, $nota);
+		}
+	?>
 </head>
 <body>
 	<main>
 		<section class="sectionPrincipal">
 			<section class="sectionForm">
-				<form action="" method="POST" class="classForm">
+				<form action="<?=$_SERVER['PHP_SELF']?>" method="POST" class="classForm">
 					<fieldset class="classFieldset">
-						<input type="text" name="nome" placeholder="Nome do Aluno">
+						<input type="text" name="nome" placeholder="Nome do Aluno" required>
 					</fieldset>
 					<fieldset class="classFieldset">
-						<input type="number" name="nota" step="0.1" placeholder="Nota do Aluno">
+						<input type="number" name="nota" step="0.1" min='0' max='10' placeholder="Nota do Aluno" required>
 					</fieldset>
 					<button type="submit" class="classBtn">Registrar</button>
 				</form>
@@ -38,18 +47,22 @@
 		</section>
 		<section class="sectionSecundaria">
 			<table class="classTable">
-				<tr class="linhaAprovado">
-					<td class="tabelaNome">Aluno1</td>
-					<td class="tabelaNota">Nota1</td>
-				</tr>
-				<tr class="linhaReprovado">
-					<td class="tabelaNome">Aluno2</td>
-					<td class="tabelaNota">Nota2</td>
-				</tr>
-				<tr class="linhaAprovado">
-					<td class="tabelaNome">Aluno3</td>
-					<td class="tabelaNota">Nota3</td>
-				</tr>
+				<?php
+					$dados = lerArq();
+
+					if ($dados) {
+						foreach ($dados as [$nome, $nota]) {
+							$classe = ($nota >= 7) ? 'linhaAprovado' : 'linhaReprovado';
+
+							echo <<<HTML
+								<tr class="$classe">
+									<td>$nome</td>
+									<td>$nota</td>
+								</tr>
+							HTML;
+						};
+					}
+				?>
 			</table>
 		</section>
 	</main>
