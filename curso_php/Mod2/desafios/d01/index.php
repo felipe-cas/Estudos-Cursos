@@ -16,6 +16,9 @@
 	?>
 </head>
 <body>
+	<header>
+		<h1>Notas de Alunos</h1>
+	</header>
 	<main>
 		<section class="sectionPrincipal">
 			<section class="sectionForm">
@@ -69,5 +72,23 @@
 	<footer>
 		<p>Made by me... :)</p>
 	</footer>
+	<script>
+		var listAlunos = document.querySelectorAll('.classTable tr');
+
+		for (let aluno of listAlunos) {
+			aluno.addEventListener('click', function () {
+				var opt = confirm("Excluir registro de:\n" + aluno.children[0].textContent);
+
+				if (opt) {
+					removeReg(aluno.children[0].textContent);
+					aluno.remove();
+				}
+			});
+		}
+
+		async function removeReg(reg) {
+			await fetch(`./functions.php?acao=remove&reg=${reg}`);
+		}
+	</script>
 </body>
 </html>

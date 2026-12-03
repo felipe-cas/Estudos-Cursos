@@ -63,3 +63,7 @@ function removeReg($aluno) {
 }
 
 
+$aux = $_GET['acao'] ?? 0;
+if ($aux == 'remove') {
+	removeReg($_GET['reg']);
+}

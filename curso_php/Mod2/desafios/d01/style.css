@@ -31,7 +31,15 @@ html, body{
 
 body{
 	display: grid;
-	grid-template-rows: 16fr 1fr;
+	grid-template-rows: 2fr 16fr 1fr;
+}
+
+header{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	background-color: var(--lavender);
 }
 
 main{
@@ -43,6 +51,7 @@ main{
 
 	padding: 20px 10px;
 	background-color: var(--ghostWhite);
+	border-top: 2px solid var(--winkle);
 }
 
 
@@ -189,15 +198,22 @@ main{
 
 .linhaAprovado{
 	background-color: var(--aprovado);
+	transition: 0.2s ease;
 }
 
 .linhaReprovado{
 	background-color: var(--reprovado);
+	transition: 0.2s ease;
 }
 
 .classTable td{
 	border: 1px solid var(--space);
 	padding: 5px;
+}
+
+.classTable tr:hover{
+	background-color: var(--lavender);
+	cursor: pointer;
 }
 
 .tabelaNome{
