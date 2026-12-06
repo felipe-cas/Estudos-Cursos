@@ -159,11 +159,14 @@ main{
 
 .classTdPFinal{
 	width: 10%;
-	border-right: 2px solid black;
 }
 
 .classTdNomeTitulo{
 	width: 50%;
+}
+
+.classUltimaColuna{
+	border-right: 2px solid black;
 }
 
 
