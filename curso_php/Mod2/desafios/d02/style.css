@@ -1,0 +1,158 @@
+@charset "UTF8";
+
+*{
+	margin: 0px;
+	padding: 0px;
+
+	font-family: Verdana, Helvetica, sans-serif;
+	font-size: 1em;
+	box-sizing: border-box;
+}
+
+html, body{
+	height: 100vh;
+	width: 100vw;
+}
+
+body{
+	display: grid;
+	grid-template-rows: auto 2fr;
+}
+
+
+
+
+
+header{
+	display: flex;
+	flex-flow: column nowrap;
+
+	justify-content: center;
+	align-items: center;
+	
+}
+
+header h1{
+	font-size: 2.2em;
+	padding: 10px;
+	padding-bottom: 0px;
+}
+
+.classMenuOpcoes{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 20px;
+
+	height: 50px;
+	width: 40%;
+	background-color: red;
+}
+
+.classMenuOpcoes div{
+	background-color: green;
+}
+
+
+
+
+
+main{
+	display: grid;
+	grid-template-columns: 4fr 1fr;
+	padding: 10px;
+	max-height: 84vh;
+}
+
+.classTabela{
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+
+	padding: 10px 0px;
+	background-color: green;
+}
+
+.classTabela div{
+	width: 90%;
+	max-height: 500px;
+	overflow-y: auto;
+}
+
+.classTabela table{
+	position: relative;
+	width: 100%;
+	border-spacing: 0px;
+}
+
+.classTabela table td{
+	border-bottom: 2px solid black;
+	border-left: 2px solid black;
+	padding: 10px 0px;
+	text-align: center;
+}
+
+.classTabela table th{
+	padding: 10px 0px;
+	border-bottom: 2px solid black;
+	border-left: 2px solid black;
+	border-top: 2px solid black;
+
+	position: sticky;
+	top: 0px;
+	z-index: 10;
+	background-color: blue;
+}
+
+.classTdCatgoria{
+	width: 20%;
+}
+
+.classTdNome{
+	width: 50%;
+	text-align: left !important;
+	text-indent: 10px;
+}
+
+.classTdDesconto{
+	width: 10%;
+}
+
+.classTdPOriginal{
+	width: 10%;
+}
+
+.classTdPFinal{
+	width: 10%;
+	border-right: 2px solid black;
+}
+
+.classTdNomeTitulo{
+	width: 50%;
+}
+
+
+
+
+.classTabelaOpcoes{
+	display: grid;
+	grid-template-rows: auto 10fr 2fr;
+	padding: 10px;
+
+	background-color: lightblue;
+
+}
+
+.classTabelaOpcoes h2{
+	text-align: center;
+	font-size: 1.3em;
+	padding: 10px;
+}
+
+.classDivOpcoes{
+	display: flex;
+	flex-flow: column nowrap;
+	gap: 10px;
+
+	padding: 5px;
+}
