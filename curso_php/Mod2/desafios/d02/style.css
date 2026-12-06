@@ -1,5 +1,17 @@
 @charset "UTF8";
 
+:root{
+	--pastelGreen:		#868C56;
+	--pastelBege:		#BFB39B;
+	--pastelWhite:		#F2EDE4;
+	--pastelLaranja:	#D9814E;
+	--pastelMarrom:		#73351F;
+	--pastelDark:		#6962554D;
+
+	--fontTitulo:		#25231E;
+	--btnActive:		#A3613B;
+}
+
 *{
 	margin: 0px;
 	padding: 0px;
@@ -17,6 +29,7 @@ html, body{
 body{
 	display: grid;
 	grid-template-rows: auto 2fr;
+	background-color: var(--pastelWhite);
 }
 
 
@@ -29,6 +42,7 @@ header{
 
 	justify-content: center;
 	align-items: center;
+	background-color: var(--pastelBege);
 	
 }
 
@@ -36,6 +50,7 @@ header h1{
 	font-size: 2.2em;
 	padding: 10px;
 	padding-bottom: 0px;
+	color: var(--fontTitulo);
 }
 
 .classMenuOpcoes{
@@ -46,11 +61,27 @@ header h1{
 
 	height: 50px;
 	width: 40%;
-	background-color: red;
 }
 
 .classMenuOpcoes div{
-	background-color: green;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	height: 70%;
+	width: 100px;
+
+	border-radius: 8px;
+	font-weight: bold;
+
+	color: var(--pastelWhite);
+	background-color: var(--pastelDark);
+	transition: 0.2s ease;
+}
+
+.classMenuOpcoes div:hover{
+	background-color: var(--pastelMarrom);
+	cursor: pointer;
 }
 
 
@@ -70,7 +101,6 @@ main{
 	align-items: flex-start;
 
 	padding: 10px 0px;
-	background-color: green;
 }
 
 .classTabela div{
@@ -83,6 +113,9 @@ main{
 	position: relative;
 	width: 100%;
 	border-spacing: 0px;
+}
+.classTabela table tbody tr:nth-child(even){
+	background-color: var(--pastelDark);
 }
 
 .classTabela table td{
@@ -97,11 +130,13 @@ main{
 	border-bottom: 2px solid black;
 	border-left: 2px solid black;
 	border-top: 2px solid black;
+	color: var(--fontTitulo);
 
 	position: sticky;
 	top: 0px;
 	z-index: 10;
-	background-color: blue;
+
+	background-color: var(--pastelBege);
 }
 
 .classTdCatgoria{
@@ -137,16 +172,20 @@ main{
 .classTabelaOpcoes{
 	display: grid;
 	grid-template-rows: auto 10fr 2fr;
+
 	padding: 10px;
+	border-radius: 16px;
 
-	background-color: lightblue;
+	box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.2);
 
+	background-color: var(--pastelGreen);
 }
 
 .classTabelaOpcoes h2{
 	text-align: center;
 	font-size: 1.3em;
 	padding: 10px;
+	color: var(--fontTitulo);
 }
 
 .classDivOpcoes{
@@ -155,4 +194,49 @@ main{
 	gap: 10px;
 
 	padding: 5px;
+}
+
+.classDivOpcoes input[type="checkbox"]{
+	appearance: none;
+	width: 15px;
+	height: 15px;
+	background-color: var(--pastelWhite);
+	border: 2px solid var(--fontTitulo);
+	border-radius: 50%;
+	cursor: pointer;
+	transition: 0.1s ease-out;
+}
+
+.classDivOpcoes input[type="checkbox"]:checked {
+	background-color: var(--pastelLaranja);
+}
+
+.classBtn{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	background-color: var(--pastelLaranja);
+	
+	border: none;
+	border-radius: 16px;
+
+	color: var(--pastelWhite);
+
+	transition: .2s ease;
+}
+
+.classBtn:hover{
+	background-color: var(--btnActive);
+	cursor: pointer;
+}
+
+.material-symbols-outlined {
+	font-variation-settings:
+	'FILL' 0,
+	'wght' 400,
+	'GRAD' 0,
+	'opsz' 24;
+	font-weight: bolder !important;
+	font-size: 2.5em !important;
 }
