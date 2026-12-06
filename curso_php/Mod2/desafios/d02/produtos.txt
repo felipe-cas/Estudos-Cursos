@@ -1,0 +1,10 @@
+Eletrônicos;Smartphone Samsung Galaxy A55 128GB;1899.90
+Eletrônicos;Fone Bluetooth JBL Tune 520BT;249.00
+Eletrônicos;Notebook Lenovo IdeaPad 1 Ryzen 5;2799.00
+Eletrônicos;Smartphone Motorola Moto G84 256GB;1499.00
+Eletrônicos;Fone Intra-auricular Redmi Buds 4 Active;139.90
+Roupas;Camiseta Básica Algodão Pima Preta;89.90
+Roupas;Calça Jeans Skinny Masculina Azul Escuro;149.90
+Roupas;Jaqueta Corta-Vento Impermeável Unissex;199.90
+Roupas;Camiseta Oversized Estampada Grafite;79.90
+Roupas;Calça Legging Suplex Cintura Alta;69.90

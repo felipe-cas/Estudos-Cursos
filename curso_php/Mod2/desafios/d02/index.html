@@ -53,23 +53,23 @@
 		<h2>Mostrar Colunas</h2>
 		<div class="classDivOpcoes">
 			<div>
-				<input type="checkbox" name="coluna1" id="checkColuna1" value="categoria" onclick="criaTabela()">
+				<input type="checkbox" name="coluna1" id="checkColuna1" value="categoria" >
 				<label for="checkColuna1">Categoria</label>
 			</div>
 			<div>
-				<input type="checkbox" name="coluna2" id="checkColuna2" value="nome" onclick="criaTabela()" checked>
+				<input type="checkbox" name="coluna2" id="checkColuna2" value="nome" checked>
 				<label for="checkColuna2">Nome</label>
 			</div>
 			<div>
-				<input type="checkbox" name="coluna3" id="checkColuna3" value="desconto" onclick="criaTabela()" checked>
+				<input type="checkbox" name="coluna3" id="checkColuna3" value="desconto" checked>
 				<label for="checkColuna3">Desconto</label>
 			</div>
 			<div>
-				<input type="checkbox" name="coluna4" id="checkColuna4" value="p_ori" onclick="criaTabela()">
+				<input type="checkbox" name="coluna4" id="checkColuna4" value="p_ori">
 				<label for="checkColuna4">Preço Original</label>
 			</div>
 			<div>
-				<input type="checkbox" name="coluna5" id="checkColuna5" value="p_fin" onclick="criaTabela()"checked>
+				<input type="checkbox" name="coluna5" id="checkColuna5" value="p_fin" checked>
 				<label for="checkColuna5">Preço Final</label>
 			</div>
 		</div>
@@ -78,6 +78,22 @@
 		</button>
 	</section>
 	<script src="scripts/tabela.js"></script>
+	<script src="scripts/dadosTabela.js"></script>
+	<script>
+		var dados;
+
+		getDados().then(resp => {
+			dados = resp;
+			criaTabela(dados);
+			
+			var checks = document.querySelectorAll('input[type="checkbox"]');
+			checks.forEach((opt) => {
+				opt.addEventListener('change', () => {
+					criaTabela(dados);
+				});
+			});
+		});
+	</script>
 </main>
 </body>
 </html>
