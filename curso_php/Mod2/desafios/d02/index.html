@@ -4,7 +4,8 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>DESAFIO 002</title>
-	<link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="stylesheet" type="text/css" href="styles/style.css">
+	<link rel="stylesheet" type="text/css" href="styles/modal.css">
 	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=add" />
 </head>
 <body>
@@ -73,12 +74,13 @@
 				<label for="checkColuna5">Preço Final</label>
 			</div>
 		</div>
-		<button class="classBtn">
+		<button class="classBtn" onclick="criaModal()">
 			<span class="material-symbols-outlined">add</span>
 		</button>
 	</section>
 	<script src="scripts/tabela.js"></script>
 	<script src="scripts/dadosTabela.js"></script>
+	<script src="scripts/modal.js" defer></script>
 	<script>
 		var dados;
 

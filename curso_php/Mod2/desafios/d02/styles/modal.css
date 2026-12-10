@@ -1,0 +1,21 @@
+@charset "UTF8";
+
+.modal{
+	/*margin: auto;*/
+	height: 50vh;
+	width: 50vw;
+}
+
+.divModal{
+	display: grid;
+	grid-template-rows: 2fr 16fr;
+	height: 100%;
+	width: 100%;
+}
+
+.divModal form{
+	display: flex;
+	flex-flow: column nowrap;
+	justify-content: space-around;
+	align-items: center;
+}
